@@ -20,7 +20,7 @@
 <link rel="stylesheet" href="css/app.css?v=11">
 <script>document.documentElement.classList.add('js');</script>
 <style>
-:root{--fx1:#1B4FD8;--fx2:#F2C230;--fx3:#FFFFFF}
+:root{--fx1:#1B4FD8;--fx2:#F2C230;--fx3:#FFFFFF;--v12-onfx:#ffffff;--v12-g1:#7b99e8;--v12-g2:#b6c7f3;--v12-g3:#dfe6fa}
 
 :root{--bg:#F5F7FC;--white:#fff;--blue:#1B4FD8;--ink:#0E1B3D;--yellow:#F2C230;--mut:#5A6480;--line:rgba(14,27,61,.16);--disp:'Montserrat',Arial,sans-serif;--body:'Golos Text',Arial,sans-serif;--mq-bg:#0E1B3D;--mq-fg:#F5F7FC}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -119,9 +119,10 @@ h1 em{font-style:normal;color:var(--yellow)}
 @media(max-width:640px){.wrap,.hdr-in{width:calc(100% - 32px)}.svcs{grid-template-columns:1fr}.svc{border-left:0!important;border-top:2px solid var(--ink)}.svc:first-child{border-top:0}.revs{grid-template-columns:1fr}.strip{grid-template-columns:1fr 1fr}.strip div{border-left:0}.strip div:nth-child(odd){border-left:0}.strip div{border-top:2px solid var(--ink)}.strip div:nth-child(-n+2){border-top:0}.gal{grid-template-columns:1fr 1fr}.gt:nth-child(1){grid-column:span 2;grid-row:auto}.gt:nth-child(1) img{aspect-ratio:4/3;height:auto}.hero{padding-top:104px}}
 
 </style>
+ <link rel="stylesheet" href="css/fx12.css?v=12">
 <link rel="stylesheet" href="css/fx13.css?v=13">
 </head>
-<body>
+<body data-v12-decor="stripes">
 <div id="prog" aria-hidden="true"></div>
 
 <header class="hdr" data-hdr>
@@ -135,6 +136,7 @@ h1 em{font-style:normal;color:var(--yellow)}
 
 <main id="top">
 <section class="hero">
+<div class="v12-art" aria-hidden="true"><span class="v12-orb v12-orb--a"></span><span class="v12-orb v12-orb--b"></span><span class="v12-orb v12-orb--c"></span><span class="v12-ring"></span>NaNNaNNaN</div>
   <div class="wrap hg">
     <div data-boot>
       <span class="kn">Красноярск · улица 9 Мая, 26а</span>
@@ -147,6 +149,8 @@ h1 em{font-style:normal;color:var(--yellow)}
       <img src="img/clean-clean/hero-sm.webp" srcset="img/clean-clean/hero-sm.webp 800w, img/clean-clean/hero-lg.webp 1600w" sizes="(max-width:1040px) 100vw, 46vw" width="800" height="660" alt="Clean Clean — сотрудники клининговой компании">
       <span class="hm-tag">4,7 на 2ГИС</span>
     </figure>
+    <figure class="v12-photo" aria-hidden="true"><img src="img/clean-clean/g02-sm.webp" alt="" loading="lazy" width="320" height="272"></figure>
+    <svg class="v12-stamp" viewBox="0 0 140 140" aria-hidden="true" focusable="false"><defs><path id="v12st-clean-clean" d="M70,70 m-52,0 a52,52 0 1,1 104,0 a52,52 0 1,1 -104,0"/></defs><circle cx="70" cy="70" r="68" fill="var(--fx1)"/><circle cx="70" cy="70" r="45" fill="none" stroke="var(--v12-onfx)" stroke-opacity=".38" stroke-width="1.2"/><text><textPath href="#v12st-clean-clean" startOffset="0">CLEAN CLEAN · КЛИНИНГ · 2ГИС 4,7 ·</textPath></text><path class="v12-stamp-star" d="M70 53c2.4 10.6 6.4 14.6 17 17-10.6 2.4-14.6 6.4-17 17-2.4-10.6-6.4-14.6-17-17 10.6-2.4 14.6-6.4 17-17Z"/></svg>
   </div>
   <div class="fx-mq" aria-hidden="true"><div class="fx-mq-track"><div class="fx-mq-g"><span>Генеральная уборка</span><i>★</i><span>После ремонта</span><i>★</i><span>Химчистка мебели</span><i>★</i><span>Мойка окон</span><i>★</i><span>Офисы</span><i>★</i><span>Ежедневно 07:00–22:00</span><i>★</i><span>4,7 на 2ГИС · 42 отзыва</span><i>★</i><span>Генеральная уборка</span><i>★</i><span>После ремонта</span><i>★</i><span>Химчистка мебели</span><i>★</i><span>Мойка окон</span><i>★</i><span>Офисы</span><i>★</i><span>Ежедневно 07:00–22:00</span><i>★</i><span>4,7 на 2ГИС · 42 отзыва</span><i>★</i></div><div class="fx-mq-g"><span>Генеральная уборка</span><i>★</i><span>После ремонта</span><i>★</i><span>Химчистка мебели</span><i>★</i><span>Мойка окон</span><i>★</i><span>Офисы</span><i>★</i><span>Ежедневно 07:00–22:00</span><i>★</i><span>4,7 на 2ГИС · 42 отзыва</span><i>★</i><span>Генеральная уборка</span><i>★</i><span>После ремонта</span><i>★</i><span>Химчистка мебели</span><i>★</i><span>Мойка окон</span><i>★</i><span>Офисы</span><i>★</i><span>Ежедневно 07:00–22:00</span><i>★</i><span>4,7 на 2ГИС · 42 отзыва</span><i>★</i></div></div></div>
   <div class="strip">
@@ -243,7 +247,11 @@ h1 em{font-style:normal;color:var(--yellow)}
     <span>© <span data-year></span> Clean Clean — клининговая компания в Красноярске.</span>
     <span>Данные и отзывы — из карточки на <a href="https://2gis.ru/krasnoyarsk/firm/70000001077816476" target="_blank" rel="noopener">2ГИС</a>. Не является публичной офертой.</span>
   </div>
+
+<div class="v12-word" aria-hidden="true">Clean Clean</div>
 </footer>
+
+<div class="v12-side" aria-hidden="true">Красноярск · клининг · 2ГИС 4,7</div>
 
 <div class="mbar" role="group" aria-label="Быстрая связь">
   <a href="tel:+73912933200">Позвонить</a>
@@ -253,5 +261,6 @@ h1 em{font-style:normal;color:var(--yellow)}
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Клининговая компания Clean Clean","url":"https://fitfuuxdev.github.io/clean-clean-krsk/","image":"https://fitfuuxdev.github.io/clean-clean-krsk/img/clean-clean/og.jpg","telephone":"+73912933200","address":{"@type":"PostalAddress","streetAddress":"улица 9 Мая, 26а, 1 этаж; вход со двора","addressLocality":"Красноярск","postalCode":"660125","addressRegion":"Красноярский край","addressCountry":"RU"},"geo":{"@type":"GeoCoordinates","latitude":"56.063635","longitude":"92.921916"},"aggregateRating":{"@type":"AggregateRating","ratingValue":"4.7","reviewCount":"42","bestRating":"5"},"priceRange":"₽₽","openingHours":["пн–вс 07:00–22:00"],"sameAs":["https://wa.me/79029102132","https://t.me/+79029102132"]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Clean Clean","item":"https://fitfuuxdev.github.io/clean-clean-krsk/"}]}</script>
 <script src="js/app.js?v=11" defer></script>
+<script src="js/fx12.js?v=12" defer></script>
 </body>
 </html>
